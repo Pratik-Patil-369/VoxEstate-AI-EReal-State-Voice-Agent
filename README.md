@@ -1,6 +1,13 @@
-# CallEstate AI — Real Estate Calling Agent & CRM
+# VoxEstate AI — Real Estate Calling Agent & RAG CRM
 
-CallEstate AI is a full-stack MVP for a real-estate business. It combines a property inventory, lead CRM, site-visit scheduling, call history, a RAG knowledge endpoint, and a LiveKit voice-agent worker.
+VoxEstate AI is a full-stack AI calling agent and CRM for real-estate teams. It combines a property inventory, lead CRM, site-visit scheduling, call history & AI follow-up reports, a PDF/DOCX/TXT RAG knowledge base with a Knowledge Gaps loop, and a LiveKit voice-agent worker.
+
+## Live Deployment
+
+- **Web Dashboard:** https://voxestate-ai-web.onrender.com
+- **Backend API:** https://voxestate-ai-api.onrender.com
+- **Interactive API Docs:** https://voxestate-ai-api.onrender.com/docs
+- **Health Check:** https://voxestate-ai-api.onrender.com/health
 
 ## What is included
 
